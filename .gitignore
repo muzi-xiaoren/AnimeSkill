@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+subtitles/
+*.srt
+*.transcript.txt
+.DS_Store
